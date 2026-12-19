@@ -1,5 +1,54 @@
 body {
-  background-color: white;
+  background-image: url("../img/sea.gif");
   color: black;
-  font-family: Verdana;
+  font-family: "Coral Pixels", Verdana;
+  font-size: 22px;
 }
+
+#container,
+header,
+footer,
+#nav,
+main,
+#right-bar {
+  border: black 2px inset;
+  text-align: center;
+  padding: 10px;
+}
+
+#container {
+  background-image: url("../img/paper.gif");
+  max-width: 900px;
+  margin: 12% auto;
+}
+header {
+  margin: 0px 0px 10px 0px;
+}
+#content {
+  display: flex;
+}
+#nav {
+  flex: 1;
+  list-style-type: none;
+}
+main {
+  flex: 4;
+  margin: 0px 10px 0px 10px;
+}
+#right-bar {
+  flex: 1;
+}
+footer {
+  margin: 10px 0px 0px 0px;
+}
+
+@media (max-width: 600px) {
+  #content {
+    flex-direction: column;
+  }
+  main {
+  margin: 10px 0px 10px 0px;
+  }
+}
+
+
